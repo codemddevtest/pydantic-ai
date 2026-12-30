@@ -1,0 +1,37 @@
+[
+ {
+  "id": "pydantic_ai_slim/pydantic_ai/providers/__init__.py::infer_provider_class",
+  "path": "pydantic_ai_slim/pydantic_ai/providers/__init__.py",
+  "qualname": "infer_provider_class",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "pydantic_ai_slim/pydantic_ai/providers/sarvam.py::SarvamProvider.base_url",
+  "path": "pydantic_ai_slim/pydantic_ai/providers/sarvam.py",
+  "qualname": "SarvamProvider.base_url",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "pydantic_ai_slim/pydantic_ai/providers/sarvam.py::SarvamProvider.model_profile",
+  "path": "pydantic_ai_slim/pydantic_ai/providers/sarvam.py",
+  "qualname": "SarvamProvider.model_profile",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "pydantic_ai_slim/pydantic_ai/providers/sarvam.py::SarvamProvider.name",
+  "path": "pydantic_ai_slim/pydantic_ai/providers/sarvam.py",
+  "qualname": "SarvamProvider.name",
+  "role": "changed",
+  "features": []
+ },
+ {
+  "id": "tests/conftest.py::sarvam_api_key",
+  "path": "tests/conftest.py",
+  "qualname": "sarvam_api_key",
+  "role": "changed",
+  "features": []
+ }
+]

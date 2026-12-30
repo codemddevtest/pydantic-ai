@@ -1,0 +1,221 @@
+{
+  "base_sha": "40aab206d07adaae2e7297e4f098a41ee63f8483",
+  "change_source": "compare",
+  "changed_component_count": 5,
+  "changed_components": [
+    ".github",
+    "docs",
+    "pydantic_ai_slim",
+    "scripts",
+    "tests"
+  ],
+  "changed_file_count": 61,
+  "changed_function_count": 5,
+  "changed_functions": [
+    "pydantic_ai_slim.pydantic_ai.providers.infer_provider_class",
+    "pydantic_ai_slim.pydantic_ai.providers.sarvam.SarvamProvider.base_url",
+    "pydantic_ai_slim.pydantic_ai.providers.sarvam.SarvamProvider.model_profile",
+    "pydantic_ai_slim.pydantic_ai.providers.sarvam.SarvamProvider.name",
+    "tests.conftest.sarvam_api_key"
+  ],
+  "deploy_targets": [],
+  "head_sha": "ef5b3405d63f3a7357dab7ed8342530a5e67b2fd",
+  "impacted_test_count": 13,
+  "impacted_tests": [
+    "tests/models/test_model_names.py",
+    "tests/models/test_sarvam.py",
+    "tests/pax/test_model_base_url.py",
+    "tests/profiles/test_resolution_matrix.py",
+    "tests/providers/test_openai_compatible_http_clients.py",
+    "tests/providers/test_provider_names.py",
+    "tests/providers/test_sarvam.py",
+    "tests/test_agent.py",
+    "tests/test_capability_spec.py",
+    "tests/test_cli.py",
+    "tests/test_conftest.py",
+    "tests/test_examples.py",
+    "tests/test_special_tokens.py"
+  ],
+  "lists_truncated": false,
+  "reason": "Some changed source files have no confirmed impacted test.",
+  "requires_full_suite": true,
+  "schema_version": 1,
+  "test_selection": [
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "pydantic_ai_slim/pydantic_ai/providers/sarvam.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "name_scan"
+      ],
+      "test_file": "tests/profiles/test_resolution_matrix.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/conftest.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "file_convention"
+      ],
+      "test_file": "tests/test_conftest.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/models/test_model_names.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/models/test_model_names.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/models/test_sarvam.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/models/test_sarvam.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/pax/test_model_base_url.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/pax/test_model_base_url.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/profiles/test_resolution_matrix.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/profiles/test_resolution_matrix.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/providers/test_openai_compatible_http_clients.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/providers/test_openai_compatible_http_clients.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/providers/test_provider_names.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/providers/test_provider_names.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/providers/test_sarvam.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/providers/test_sarvam.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/test_agent.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/test_agent.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/test_capability_spec.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/test_capability_spec.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/test_cli.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/test_cli.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/test_examples.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/test_examples.py"
+    },
+    {
+      "changed_file_count": 1,
+      "changed_files": [
+        "tests/test_special_tokens.py"
+      ],
+      "changed_files_truncated": false,
+      "language": "python",
+      "selected_by": [
+        "changed_test"
+      ],
+      "test_file": "tests/test_special_tokens.py"
+    }
+  ],
+  "unresolved_file_count": 5,
+  "unresolved_files": [
+    "pydantic_ai_slim/pydantic_ai/agent/_spec_providers.py",
+    "pydantic_ai_slim/pydantic_ai/models/__init__.py",
+    "pydantic_ai_slim/pydantic_ai/models/_known_model_names.py",
+    "pydantic_ai_slim/pydantic_ai/providers/__init__.py",
+    "scripts/generate_spec_providers.py"
+  ]
+}
